@@ -1,0 +1,473 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.navbar{
+    background-color: rgba(58, 51, 51, 0.902);
+    position: fixed;
+    width: 100%;
+    height: 50px;
+    z-index: 500;
+    padding: 20px;
+    top: 0%;
+}
+.logo{
+   padding: 6px;
+   width: 200px;
+   height: 100%;
+   align-items: center;
+   /* justify-content: center; */
+   display: flex;
+}
+.logo-image{
+    position: relative;
+    top: -6px;
+    width: 110px;
+    height: 80px;
+    overflow: hidden;
+    border: none;
+    border-radius: 5px;
+}
+.logo-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.content-logo{
+    position: relative;
+    top: -160%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3px;
+}
+.list-logo{
+    display: flex;
+    list-style-type: none;
+    gap: 30px;
+}
+.list-logo li{
+    color: aliceblue;
+    font-size: 25px;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.list-logo li:hover{
+    background-color: chartreuse;
+    border: none;
+    border-radius: 5px;
+    border-bottom: 4px solid red;
+    color: black;
+}
+.main{
+    width: 85vw;
+    height: 100vh;
+    /* background-color: rgba(168, 51, 168, 0.792); */
+    margin: 80px auto;
+}
+.card-flasshall{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width:1200px;
+    padding: 10px;
+    margin: auto;
+    /* background-color: rgba(0, 0, 0, 0.5); */
+}
+.card-image{
+    overflow: hidden;
+    position: relative;
+    border-radius: 10px;
+    /* background-color: white; */
+  
+}
+.card-image img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.discount1{
+    position:absolute;
+    background-color: red;
+    color: white;
+    top: 4px;
+    left: 10px;
+    font-size: 15px;
+    font-weight:bold;
+    padding:7px;
+    border:none;
+    border-radius: 10px;
+    width: 110px;
+    text-align:center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.discount1:hover{
+    transform: scale(1.2);
+}
+.stock1{
+    position:absolute;
+    top: 50px;
+    background-color: red;
+    color: white;
+    left: 10px;
+    font-size: 15px;
+    font-weight:bold;
+    padding:7px;
+    border:none;
+    border-radius: 10px;
+    width: 110px;
+    text-align:center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.stock1:hover{
+    transform: scale(1.2);
+}
+.card{
+    /* overflow: hidden; */
+    border-radius: 10px;
+    padding: 10px;
+    background-color: white;
+   
+}
+.text-card1{
+    padding: 10px;
+    /* text-align: center; */
+    font-weight: bold;
+    font-size: 15px;
+}
+.text-card1 .text-bold{
+    color:green;
+    font-size: 15px;
+}
+.text-card1 .fix-price1{
+    color: red;
+    font-size: 15px;
+}
+.text-card1 .del-price1{
+    color: black;
+    font-size: 13px;
+    text-decoration: line-through;
+}
+.text-card1 .good-price1{
+    color: rgba(0, 0, 255, 0.86);
+    font-size: 15px;
+}
+.text-card1 .rating-star{
+    color: gold;
+    font-size: 16px;
+    position: relative;
+    left: 80px;
+}
+.text-card1 .btn-card{
+    padding: 7px;
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    background-color: blue;
+    font-size: 15px;
+    cursor: pointer;
+}
+.text-card1 .fav-card{
+    padding: 7px;
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    background-color: hotpink;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    cursor: pointer;
+}
+.text-card2{
+    padding: 10px;
+}
+.text-card2 .text-bold2{
+    color:green;
+    font-size: 15px;
+    font-weight: bold;
+}
+.text-card2 .text-service2{
+    font-weight: bold;
+    font-size: 16px;
+}
+.text-card2 .good-price2{
+    color: blue;
+    font-weight: bold;
+    font-size: 15px;
+}
+.text-card2 .fix-price2{
+    font-weight: bold;
+    color: red;
+    font-size: 15px;
+}
+.text-card2 .del-price2{
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: line-through;
+}
+.text-card2 .rating-star2{
+    color: gold;
+    font-size: 16px;
+    position: relative;
+    left: 70px;
+}
+.text-card2 .btn-card{
+    padding: 7px;
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    background-color: blue;
+    font-size: 15px;
+    cursor: pointer;
+}
+.text-card2 .fav-card{
+    padding: 7px;
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    background-color: hotpink;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    cursor: pointer;
+}
+.discount2{
+    position:absolute;
+    top: 4px;
+    left: 10px;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    border:none;
+    font-size: 15px;
+    padding: 7px;
+    width: 110px;
+    text-align:center;
+    font-weight:bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.discount2:hover{
+    transform: scale(1.2);
+}
+.stock2{
+    position:absolute;
+    top: 50px;
+    left: 10px;
+    border-radius: 10px;
+    border:none;
+    background-color: blue;
+    color:white;
+    font-size: 15px;
+    padding: 7px;
+    width: 110px;
+    text-align:center;
+    font-weight:bold;
+    cursor: pointer;
+    transition: all 0.2S ease;
+}
+.stock2:hover{
+    transform: scale(1.2);
+}
+.text-card3{
+    padding: 10px;
+}
+.text-card3 .text-bold{
+    font-weight: bold;
+    font-size: 15px;
+    color: green;
+}
+.text-card3 .text-service{
+    font-weight: bold;
+    font-size: 16px;
+}
+.text-card3 .good-price{
+    color: blue;
+    font-weight: bold;
+    font-size: 15px;
+}
+.text-card3 .fix-price{
+    font-weight: bold;
+    color: red;
+    font-size: 15px;
+}
+.text-card3 .del-price{
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: line-through;
+}
+.text-card3 .rating-star{
+    font-size: 15px;
+    color: gold;
+    position: relative;
+    left: 70px;
+}
+.text-card3 .btn-card{
+    padding: 7px;
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    background-color: blue;
+    font-size: 15px;
+    cursor: pointer;
+}
+.text-card3 .fav-card{
+    padding: 7px;
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    background-color: hotpink;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    cursor: pointer;
+}
+.discount3{
+    position:absolute;
+    top: 4px;
+    left: 10px;
+    background-color: purple;
+    color: white;
+    border-radius: 10px;
+    border:none;
+    font-size: 15px;
+    padding: 7px;
+    width: 110px;
+    text-align:center;
+    font-weight:bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.discount3:hover{
+    transform: scale(1.2);
+}
+.stock3{
+    position:absolute;
+    top: 50px;
+    left: 10px;
+    border-radius: 10px;
+    border:none;
+    background-color: purple;
+    color:white;
+    font-size: 15px;
+    padding: 7px;
+    width: 110px;
+    font-weight:bold;
+    text-align:center;
+    cursor: pointer;
+   transition: all 0.2s ease;
+}
+.stock3:hover{
+    transform: scale(1.2);
+}
+.text-card4{
+    padding:10px;
+}
+.text-card4 .text-bold{
+    font-weight: bold;
+    font-size: 15px;
+    color: green;
+}
+.text-card4 .text-service{
+    font-weight: bold;
+    font-size: 16px;
+}
+.text-card4 .good-price{
+    color: blue;
+    font-weight: bold;
+    font-size: 15px;
+}
+.text-card4 .fix-price{
+    font-weight: bold;
+    color: red;
+    font-size: 15px;
+}
+.text-card4 .del-price{
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: line-through;
+}
+.text-card4 .rating-star{
+    font-size: 15px;
+    color: gold;
+    position: relative;
+    left: 70px;
+}
+.text-card4 .btn-card{
+    padding: 7px;
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    background-color: blue;
+    font-size: 15px;
+    cursor: pointer;
+}
+.text-card4 .fav-card{
+    padding: 7px;
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    background-color: hotpink;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    cursor: pointer;
+}
+.discount4{
+    position:absolute;
+    top: 4px;
+    left: 10px;
+    background-color: salmon;
+    color: white;
+    border-radius: 10px;
+    border:none;
+    font-size: 15px;
+    padding: 7px;
+    width: 110px;
+    text-align:center;
+    font-weight:bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.discount4:hover{
+    transform: scale(1.2);
+}
+.stock4{
+    position:absolute;
+    top: 50px;
+    left: 10px;
+    border-radius: 10px;
+    border:none;
+    background-color: salmon;
+    color:white;
+    font-size: 15px;
+    padding: 7px;
+    width: 110px;
+    font-weight:bold;
+    text-align:center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.stock4:hover{
+    transform: scale(1.2);
+}

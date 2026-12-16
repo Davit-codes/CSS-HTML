@@ -1,0 +1,55 @@
+body{
+  margin: 0%;
+  padding: 10%;
+  background-color: red;
+}
+.container{
+    display: grid;
+    width: 1200px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: auto;
+}
+.box{
+    padding: 15px;
+    text-align: center;
+    background-color: aqua;
+    overflow: hidden;
+    border-radius: 10px;
+    
+}
+.box img{
+    width: 100%;
+    border: radius 10px ;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.Brand{
+    color: blue;
+}
+.name-brand{
+    /* text-decoration: underline overline; */
+    font-size: 25px;
+    color: black;
+    font-weight: bold;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.price-brand{
+    /* text-transform: capitalize; */
+    font-size: 26px;
+    font-style: italic;
+}
+.discount{
+    font-size: 22px;
+    font-style: italic;
+}
+.btn-buy{
+    width: 100%;
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: blue;
+    cursor: pointer;
+}

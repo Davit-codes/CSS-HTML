@@ -1,0 +1,98 @@
+body{
+    padding: 0%;
+    margin: 0%;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    background-color: white; 
+    margin: auto;
+}
+.content1{
+    width: 90%;
+    height: 200px;
+    margin: auto;
+    display: flex;
+    background-color: black;
+    flex-direction: column;
+    justify-content: center;
+}
+.content1 h1{
+   text-shadow: 2px 2px blue,2.8px 2.8px pink;
+   margin: auto;
+   margin-bottom: 40px;
+   /* margin-left: 45%; */
+   font-style: italic;
+   /* background-color: red ; */
+   color: white;
+}
+.list-center{
+    list-style-type: none;
+    display: flex;
+   margin: auto;
+   /* margin-right: 45%; */
+    gap: 25px;
+    /* margin-top: 50px; */
+}
+.btn{
+    background-color: black;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: blue;
+}
+/* .nav1{
+       border-top: 1px solid rgba(128, 128, 128, 0.916);
+        /* border-top-width: 90%; 
+}*/
+/* .nav2{
+    border-top: 1px solid rgba(128, 128, 128, 0.916);
+} */
+.content2{
+    width: 90%;
+    height: 200px;
+    background-color: rgba(128, 128, 128, 0.76);
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    
+}
+.content2 p,h2{
+   /* margin-left: 20px; */
+   text-align: center;
+}
+.content3{
+    width: 90%;
+    height: 200px;
+    background-color: rgba(128, 128, 128, 0.631);
+    margin: auto;
+}
+.content3 img{
+    width: 90px;
+    height: 70px;
+    border-radius: 50%;
+    box-shadow: inset 1px 1px 10px 1px blue;
+    margin-left: 20px;
+    overflow: hidden;
+    position: relative;
+    top: 5px;
+    /* margin-top: 15px; -> it's the same like position: relative;*/
+}
+.Info{
+    margin-right: 90%;
+}
+.Info:hover{
+    background-color: pink;
+    border: none;
+    border-radius: 5px;
+    margin-left: 2px;
+}

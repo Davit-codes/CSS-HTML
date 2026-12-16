@@ -1,0 +1,488 @@
+/* ==========================================================
+   Portfolio CSS - Dark theme, plain CSS (no frameworks)
+   Layout tools used:
+   - Flexbox: navbar, buttons, footer links
+   - Grid:    hero, about, cards, contact
+   ========================================================== */
+
+/* ---------- 1. Variables & Reset ---------- */
+:root {
+  --bg: #0f172a;          /* page background */
+  --bg-dark: #020617;     /* header & footer */
+  --card: #1e293b;        /* card background */
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #38bdf8;      /* sky blue */
+  --accent-hover: #7dd3fc;
+  --radius: 16px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+   scroll-behavior: smooth; /*smooth scrolling when clicking nav links */
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- 2. Navbar (fixed at top) ---------- */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--bg-dark);
+  border-bottom: 1px solid var(--border);
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.nav-links .nav-btn {
+  background-color: var(--accent);
+  color: var(--bg-dark);
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+}
+
+.nav-links .nav-btn:hover {
+  background-color: var(--accent-hover);
+  color: var(--bg-dark);
+}
+
+/* ---------- 3. Buttons (used in hero, about, form) ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  border: 2px solid var(--accent);
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--bg-dark);
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--accent);
+}
+
+.btn-outline:hover {
+  background-color: var(--accent);
+  color: var(--bg-dark);
+  transform: translateY(-2px);
+}
+
+/* ---------- 4. Hero / Home ---------- */
+.hero {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10rem 1.5rem 6rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* text left, photo right */
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero-tag {
+  color: var(--accent);
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  margin: 0.5rem 0;
+}
+
+.hero-role {
+  font-size: 1.8rem;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.hero-intro {
+  color: var(--muted);
+  max-width: 500px;
+  margin-bottom: 2rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%; /* makes the photo a circle */
+  border: 5px solid var(--accent);
+  box-shadow: 0 20px 50px rgba(56, 189, 248, 0.25);
+}
+
+/* ---------- 5. Sections (shared style) ---------- */
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+  scroll-margin-top: 70px; /* stops headings hiding under fixed navbar */
+}
+
+.section-tag {
+  text-align: center;
+  color: var(--accent);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 3rem;
+}
+
+/* ---------- 6. About ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 1.2rem;
+}
+
+.about-info {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 2rem;
+}
+
+.about-info p {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-info p:last-child {
+  border-bottom: none;
+}
+
+.available {
+  color: #34d399; /* green = open to work */
+  font-weight: bold;
+}
+
+/* ---------- 7. Cards (Skills & Projects) ---------- */
+/* auto-fit + minmax = automatically 3, 2 or 1 columns */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+}
+
+.card h3 {
+  margin-bottom: 0.6rem;
+}
+
+.card p {
+  color: var(--muted);
+}
+
+.card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Project cards have an image area on top */
+.project-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.project-img {
+  height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.project-1 { background: linear-gradient(135deg, #2563eb, #38bdf8); }
+.project-2 { background: linear-gradient(135deg, #7c3aed, #ec4899); }
+.project-3 { background: linear-gradient(135deg, #059669, #38bdf8); }
+
+.project-body {
+  padding: 1.5rem;
+}
+
+.tags {
+  margin: 1rem 0;
+}
+
+.tags span {
+  display: inline-block;
+  background-color: var(--bg);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  margin-right: 0.4rem;
+}
+
+.project-link {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.project-link:hover {
+  color: var(--accent-hover);
+}
+
+/* ---------- 8. Contact ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.contact-info p {
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+
+.contact-info strong {
+  color: var(--text);
+}
+
+.contact-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background-color: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1.2rem;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* ---------- 9. Footer ---------- */
+.footer {
+  background-color: var(--bg-dark);
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 3rem 1.5rem 2rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 1.2rem 0;
+}
+
+.footer-links a {
+  color: var(--muted);
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+.social-links a {
+  display: inline-block;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.4rem 1.1rem;
+  margin: 0 0.3rem 1.2rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.social-links a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.copyright {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+   max-width = apply these styles when screen is SMALLER
+   ========================================================== */
+
+/* Tablet (900px and below): stack 2-column layouts into 1 */
+@media (max-width: 900px) {
+  .hero,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero {
+    padding-top: 9rem;
+  }
+
+  .hero-intro {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .about-text .btn {
+    margin-top: 0.5rem;
+  }
+}
+
+/* Mobile (600px and below) */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column; /* logo on top, links below */
+    gap: 0.8rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .section {
+    scroll-margin-top: 120px; /* taller navbar on mobile */
+    padding: 4rem 1.2rem;
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-role {
+    font-size: 1.3rem;
+  }
+
+  .hero-image img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .hero-buttons {
+    flex-direction: column; /* buttons full-width, stacked */
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+}

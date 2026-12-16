@@ -1,0 +1,263 @@
+body{
+    padding: 0%;
+    margin: 0%;
+}
+.main{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(128, 128, 128, 0.035);
+}
+.sup-title{
+    background-color: rgba(78, 71, 71, 0.246);
+    margin:  auto;
+    width: 85%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.sup-title button{
+    color: white;
+    font-size: 25px;
+    padding: 3px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(55, 55, 199);
+  
+}
+button:hover{
+    cursor: pointer;
+}
+.btn-left{
+    margin-left: 10px;
+    font-size: 30px;
+}
+.btn-right{
+    /* transform: translate(-20px); */
+    margin-right: 10px;
+}
+.sub-title{
+     width: 85%;
+     height: 80%;
+     background-color: rgba(128, 128, 128, 0.058);
+    margin: auto;
+    padding-top: 10px;
+    box-sizing: border-box;
+     
+}
+.container1{
+    width: 100%;  
+    height: 50%;
+    /* background-color: blue; */
+    display: flex;
+    margin: auto;
+}
+.sub-title h2{
+     margin: 0%;
+}
+.sub-title h2,span{
+    margin-left: 40px;
+    font-size: 15px;
+}
+.sub-title span{
+    font-size: 15px;
+}
+.sub-title h2{
+    font-size: 20px;
+}
+/* .container{
+    width: 100%;
+    height: 50%;
+    overflow: hidden;
+    
+}
+.list-container{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+.list-box img{
+    width: 100px;
+    height: 50px;
+    object-fit: cover;
+    background-color: blue;
+} */
+ .list-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    /* align-items: center; */
+    margin-right: 45px;
+    gap: 7px;
+    list-style: none;
+}
+
+.list-box {
+    width: 100%;
+    height: 50%;
+    border: 1px solid gray;
+    /* margin-right: 50px; */
+    border-radius: 10px;
+    background-color: white;
+   
+}
+
+.list-box img {
+    overflow: hidden;
+    object-fit: cover;
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.list-box b {
+    font-size: 22px;
+    margin-left: 10px;
+    /* margin: 10px 0;
+    */
+}
+
+.list-box p {
+    margin-left: 10px;
+    font-size: 18px;
+    min-height: 65px;
+}
+
+.list-box button {
+    border-radius: 10px;
+    border: none;
+    color: white;
+    padding: 10px;
+    margin-left: 130px;
+    cursor: pointer;
+    background-color: rgba(25, 25, 228, 0.891);
+} 
+.price1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.price1 b{
+    margin: 3%;
+}
+.name-title1{
+    color: rgba(190, 14, 190, 0.886);
+    text-shadow: 1px 1px red,1.5px 1.5px blue;
+}
+.container2{
+    width: 100%;
+    height: 50%;
+    margin: auto;
+    display: flex;
+    /* background-color: yellow; */
+}
+.list-container2{
+    width: 94%;
+    height: 600px;
+    
+    /* margin-right: 20px; */
+    display: flex;
+    
+    list-style-type: none;
+    gap: 10px;
+}
+.list-box2{
+    width: 100%;
+    height: 60%;
+    border: 1px solid rgba(90, 79, 79, 0.408);
+    border-radius: 10px;
+   
+    background-color: white;
+}
+.list-box2 img{
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.list-box2 p{
+    margin-left: 10px;
+    font-size: 18px;
+}
+.name-title2{
+    font-size: 22px;
+    color: blue;
+    text-shadow: 1px 1px,red 1.5px 1.5px  ;
+    margin-left: 10px;
+}
+.price2{
+    margin-left: 10px;
+}
+.price2 b{
+    font-size: 22px;
+}
+.price2 button{
+    border: none;
+    border-radius: 10px;
+    padding: 9px ;
+    margin-left: 140px;
+    font-size: 15px;
+    background-color: blue;
+    color: white;
+}
+.cart2{
+    margin-left: 0px;
+}
+.price-2 button{
+    border: none;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    margin-left: 160px;
+}
+.price2-p0 b{
+    margin-left: 10px;
+    font-size: 20px;
+}
+.price2-p0 button{
+    border: none;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    margin-left: 215px;
+    position: relative;
+    top: -20px;
+}
+.price2-p1 b{
+    margin-left: 10px;
+    font-size: 20px;
+}
+.price2-p1 button{
+    border: none;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    margin-left: 145px;
+}
+.price2-p3 b{
+    margin-left: 10px;
+    font-size: 20px;
+}
+.price2-p3 button{
+    border: none;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    margin-left: 170px;
+}
+.price-2 b{
+    font-size: 20px;
+    margin-left: 10px;
+}
+.cart4{
+    margin-left: 25px;
+}

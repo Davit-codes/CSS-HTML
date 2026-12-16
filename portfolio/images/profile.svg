@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Profile placeholder illustration">
+  <!-- Background -->
+  <rect width="400" height="400" fill="#1e293b"/>
+  <circle cx="200" cy="200" r="150" fill="#312e81"/>
+  <!-- Body / shirt -->
+  <path d="M200 255c-70 0-110 36-118 88-3 20 6 57 118 57s121-37 118-57c-8-52-48-88-118-88z" fill="#38bdf8"/>
+  <!-- Neck -->
+  <rect x="178" y="200" width="44" height="55" rx="12" fill="#e8a87c"/>
+  <!-- Face -->
+  <circle cx="200" cy="160" r="64" fill="#f2c09a"/>
+  <!-- Hair -->
+  <path d="M136 158c0-48 28-82 64-82s64 34 64 82c0 6-2 10-6 10-22-18-38-24-58-24s-36 6-58 24c-4 0-6-4-6-10z" fill="#1f2937"/>
+  <!-- Eyes -->
+  <circle cx="176" cy="168" r="6" fill="#1f2937"/>
+  <circle cx="224" cy="168" r="6" fill="#1f2937"/>
+  <!-- Smile -->
+  <path d="M178 192c7 10 15 14 22 14s15-4 22-14" fill="none" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+</svg>
